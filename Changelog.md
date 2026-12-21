@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0.3
+
+* Supports GHC 9.12 and 9.14
+* Drops GHC 9.2 and 9.4 support
+
 ## 1.1.0.2
 
 * Supports GHC 9.10
